@@ -6,13 +6,15 @@
 
 ## Материалы
 
-- [Первый рабочий запрос к ИИ](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/01-first-request.md)
-- [Как устроить ГДД](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/02-gdd-structure.md)
-- [Как писать правила, которые легко найти](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/03-searchable-rules.md)
-- [Как искать в ГДД](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/04-gdd-search.md)
-- [Итоговая практика](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/05-practice.md)
+- [Как работает языковая модель и как дать ей задачу](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/01-first-request.md)
+- [Как организовать ГДД для человека и ИИ](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/02-gdd-structure.md)
+- [Как искать и проверять информацию в ГДД](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/03-gdd-search.md)
+- [Как внести изменение в спецификацию и сообщить команде](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/04-change-handoff.md)
+- [Итоговая практика на новом кейсе](https://github.com/katamary/ai-for-game-designers/blob/main/lessons/05-practice.md)
 
 Первое упражнение по поиску: [два варианта ГДД для доски ежедневных контрактов](https://github.com/katamary/ai-for-game-designers/tree/main/labs/gdd-search-lab). Кейс вымышленный. На занятии открывайте только тот вариант, который выдал ведущий.
+
+Для занятия 4 есть [учебная спецификация доски контрактов](labs/spec-change-lab/contracts-baseline.md). Она используется как исходная версия, которую участники меняют в своей копии.
 
 ## Лицензия
 
